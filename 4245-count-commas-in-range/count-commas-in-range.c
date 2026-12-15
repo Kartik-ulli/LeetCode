@@ -3,9 +3,7 @@ int countCommas(int n) {
     if(n<1000){
         return 0;
     }else{
-        for(int i=1000;i<=n;i++){
-            count++;
-        }
+        count=n-999;
     }
     return count;
 
